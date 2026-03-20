@@ -5,7 +5,7 @@ env/
 
 # Data files (too large for git)
 data/
-*.db
+drug_reviews.db
 
 # Python
 __pycache__/

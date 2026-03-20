@@ -1,7 +1,16 @@
 import streamlit as st
 import pandas as pd
 import sqlite3
+import gzip
+import shutil
+import os
 from collections import Counter
+
+# Decompress database if needed (for deployment)
+if not os.path.exists('drug_reviews.db') and os.path.exists('drug_reviews.db.gz'):
+    with gzip.open('drug_reviews.db.gz', 'rb') as f_in:
+        with open('drug_reviews.db', 'wb') as f_out:
+            shutil.copyfileobj(f_in, f_out)
 
 # Config
 st.set_page_config(
