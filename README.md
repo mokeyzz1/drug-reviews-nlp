@@ -80,11 +80,28 @@ This isn't an academic exercise. A healthtech platform could use these insights 
 
 ---
 
+## Streamlit Dashboard
+
+The project includes an interactive **Drug Alternative Finder** dashboard built with Streamlit.
+
+**Features:**
+- Select a medical condition to explore
+- View condition overview metrics (review count, average rating, drug options)
+- Compare highest and lowest rated drugs side-by-side
+- Drill into specific drug details with ratings, side effects, and sample reviews
+
+**Run the dashboard:**
+```bash
+streamlit run app.py
+```
+
+---
+
 ## How to Run
 
 ### Requirements
 ```bash
-pip install pandas numpy sqlite3 plotly nltk scikit-learn
+pip install -r requirements.txt
 ```
 
 ### NLTK Data
@@ -100,10 +117,12 @@ nltk.download('wordnet')
 1. Place `drugsComTrain_raw.csv` and `drugsComTest_raw.csv` in the `data/` folder
 2. Open `drug_reviews_nlp.ipynb` in Jupyter
 3. Run all cells sequentially
+4. Run `streamlit run app.py` to launch the dashboard
 
 ### Output Files
 - `drug_reviews.db` — SQLite database with normalized schema
 - Interactive Plotly visualizations embedded in notebook
+- Streamlit dashboard for drug comparison
 
 ---
 
@@ -121,4 +140,4 @@ nltk.download('wordnet')
 
 ---
 
-*Built with Python, SQL, NLTK, scikit-learn, and Plotly.*
+*Built with Python, SQL, NLTK, scikit-learn, Plotly, and Streamlit.*
